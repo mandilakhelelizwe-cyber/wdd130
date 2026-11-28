@@ -1,6 +1,5 @@
 :root {
     --primary-color: #055a05;
-    --secondary-color: #f4a261;
     --accent1-color: #264653;
     --accent2-color: #e9c46a;
     --heading-font: "Times New Roman", "Georgia", serif;
@@ -78,11 +77,6 @@ h1 {
     float: right;
     width: 125px;
     margin-left: 16px;
-}
-
-.socialmedia img {
-    width: 32px;
-    height: auto;
 }
 
 /* Header layout using CSS Grid */
