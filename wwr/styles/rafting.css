@@ -19,8 +19,6 @@ body {
     color: var(--accent1-color);
 }
 
-}
-
 h1,
 h2 {
     font-family: var(--heading-font);
